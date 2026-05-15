@@ -6,7 +6,7 @@ export const personalInfo = {
   location: 'Bhopal, India',
   email: 'mohitdongray23@gmail.com',
   linkedin: 'https://www.linkedin.com/in/mohit-dongray-067a25380/',
-  github: 'https://github.com/mohitdongray',
+  github: 'https://github.com/mohitdongrayy',
   bio: "Final-year Diploma student passionate about full-stack development, AI platforms, and building real-world applications.",
   longBio: `I'm a final-year Diploma in Computer Science Engineering student from Bhopal, India, deeply passionate about building impactful digital products. My journey in tech revolves around crafting seamless full-stack web applications and exploring the frontier of AI-driven platforms.
 
@@ -81,15 +81,15 @@ export const timeline = [
   },
   {
     year: '2025',
-    title: 'AI Platform Development',
-    description: 'Developed DeepGenAI, a multi-modal AI generation platform integrating image, audio, and video AI APIs. Gained hands-on experience with AI orchestration and production-grade architecture.',
-    icon: '🤖',
-  },
-  {
-    year: '2025',
     title: 'Hackathon Participation',
     description: 'Participated in a competitive hackathon and built a Weather-Based Disaster Detection System — applying real-time API integration and data-driven prediction under time pressure.',
     icon: '🏆',
+  },
+  {
+    year: '2026',
+    title: 'AI Platform Development',
+    description: 'Developed DeepGenAI, a multi-modal AI generation platform integrating image, audio, and video AI APIs. Gained hands-on experience with AI orchestration and production-grade architecture.',
+    icon: '🤖',
   },
   {
     year: '2025-2026',
